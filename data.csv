@@ -1,0 +1,504 @@
+Location,State,Region,Investment,Construction,BusinessType
+Urban,Dodoma,East,1617630,Frame,Retail
+Urban,Kigoma,East,8678500,Fire Resist,Apartment
+Rural,Dodoma,Midwest,2052660,Frame,Farming
+Urban,Dodoma,East,17580000,Frame,Apartment
+Urban,Iringa,East,1925000,Masonry,Hospitality
+Urban,Kigoma,Midwest,12934500,Frame,Apartment
+Urban,Dodoma,Midwest,928300,Masonry,Office Bldg
+Rural,Dodoma,East,2219900,Frame,Farming
+Urban,Dodoma,East,14100000,Frame,Apartment
+Urban,Dodoma,East,4762808,Masonry,Other
+Urban,Dodoma,East,13925190,Frame,Apartment
+Urban,Kigoma,East,6350000,Frame,Apartment
+Urban,Dar es Salaam,Midwest,4036000,Masonry,Medical
+Urban,Kigoma,East,472800,Masonry,Retail
+Urban,Dodoma,Midwest,11710880,Masonry,Apartment
+Urban,Kigoma,East,1370300,Frame,Apartment
+Rural,Dodoma,Midwest,1432835,Frame,Farming
+Urban,Dodoma,East,82000,Masonry,Organization
+Urban,Dodoma,East,192000,Masonry,Retail
+Urban,Mwanza,East,4950000,Frame,Office Bldg
+Urban,Arusha,Northeast,2432875,Fire Resist,Apartment
+Urban,Dodoma,Central,1529600,Masonry,Apartment
+Urban,Dodoma,East,7677000,Frame,Apartment
+Urban,Dodoma,East,13750000,Frame,Apartment
+Rural,Dar es Salaam,East,2529400,Frame,Farming
+Urban,Kigoma,East,2328650,Frame,Organization
+Urban,Dar es Salaam,Midwest,4380200,Masonry,Office Bldg
+Urban,Dodoma,East,2815000,Metal Clad,Apartment
+Urban,Mwanza,East,1177700,Frame,Hospitality
+Urban,Kigoma,Northeast,7203500,Frame,Office Bldg
+Urban,Dar es Salaam,Midwest,53410614,Frame,Construction
+Urban,Iringa,East,3189300,Masonry,Service
+Rural,Kigoma,Midwest,3145700,Frame,Education
+Urban,Arusha,Midwest,1451100,Frame,Recreation
+Urban,Dodoma,Central,1787900,Frame,Office Bldg
+Urban,Kigoma,East,18777355,Frame,Apartment
+Urban,Dodoma,Midwest,8800000,Fire Resist,Office Bldg
+Urban,Dodoma,East,1123000,Frame,Office Bldg
+Rural,Dodoma,East,2145420,Frame,Farming
+Urban,Dodoma,East,18933000,Frame,Office Bldg
+Urban,Dodoma,East,21400000,Fire Resist,Apartment
+Urban,Dodoma,East,3754000,Frame,Office Bldg
+Urban,Dodoma,East,9650000,Frame,Office Bldg
+Urban,Dar es Salaam,East,9503000,Frame,Office Bldg
+Urban,Kigoma,East,1688300,Frame,Hospitality
+Urban,Dodoma,Midwest,17856705,Masonry,Apartment
+Urban,Kigoma,East,7577000,Frame,Apartment
+Urban,Dar es Salaam,Midwest,1990915,Masonry,Office Bldg
+Urban,Iringa,East,1245000,Frame,Hospitality
+Urban,Kigoma,Midwest,1895000,Masonry,Office Bldg
+Urban,Dodoma,Midwest,5000368,Masonry,Manufacturing
+Urban,Dar es Salaam,East,8397700,Frame,Apartment
+Urban,Dar es Salaam,East,36356000,Fire Resist,Apartment
+Urban,Arusha,East,16932600,Fire Resist,Apartment
+Urban,Arusha,Central,1849000,Metal Clad,Retail
+Urban,Dar es Salaam,Central,218490,Frame,Apartment
+Urban,Kigoma,East,3052600,Frame,Apartment
+Urban,Dodoma,Midwest,8126500,Masonry,Organization
+Urban,Dar es Salaam,East,11400000,Masonry,Apartment
+Urban,Dodoma,East,5918400,Frame,Farming
+Rural,Dodoma,East,2550750,Frame,Farming
+Urban,Dodoma,East,140000,Masonry,Retail
+Urban,Dodoma,East,725000,Masonry,Service
+Urban,Dodoma,East,10098900,Frame,Office Bldg
+Rural,Dar es Salaam,East,2937200,Frame,Farming
+Urban,Dodoma,East,3644800,Frame,Apartment
+Urban,Dodoma,East,13882500,Frame,Apartment
+Rural,Dodoma,East,2050000,Frame,Farming
+Rural,Dodoma,East,3805200,Metal Clad,Farming
+Rural,Kigoma,East,1417800,Frame,Organization
+Rural,Dar es Salaam,Midwest,5613900,Masonry,Farming
+Urban,Mwanza,East,2471100,Frame,Farming
+Rural,Kigoma,Northeast,2985950,Frame,Farming
+Urban,Dodoma,Midwest,9062700,Fire Resist,Hospitality
+Urban,Dar es Salaam,East,7350000,Frame,Apartment
+Urban,Dodoma,East,1300900,Masonry,Office Bldg
+Urban,Dodoma,East,12750000,Frame,Apartment
+Urban,Dodoma,East,7585000,Fire Resist,Office Bldg
+Urban,Dodoma,East,9493313,Masonry,Apartment
+Urban,Kilimanjaro,East,10302000,Fire Resist,Office Bldg
+Urban,Kigoma,Northeast,2500000,Metal Clad,Manufacturing
+Urban,Dodoma,Midwest,4833900,Masonry,Office Bldg
+Urban,Dodoma,East,2029500,Metal Clad,Apartment
+Rural,Dodoma,East,2233200,Frame,Farming
+Urban,Dodoma,East,2001250,Frame,Office Bldg
+Rural,Dar es Salaam,East,1498850,Metal Clad,Farming
+Urban,Dodoma,East,405556,Frame,Apartment
+Urban,Dodoma,East,1311220,Frame,Apartment
+Urban,Arusha,East,1769785,Frame,Hospitality
+Urban,Dodoma,Central,5377000,Frame,Apartment
+Rural,Dodoma,East,1599860,Frame,Farming
+Urban,Dar es Salaam,East,10780450,Frame,Apartment
+Urban,Dar es Salaam,East,3839200,Masonry,Apartment
+Urban,Kigoma,East,296000,Frame,Apartment
+Rural,Dar es Salaam,Midwest,2707630,Frame,Farming
+Urban,Dodoma,East,2249500,Frame,Farming
+Urban,Kigoma,East,7611000,Masonry,Office Bldg
+Rural,Dar es Salaam,Midwest,1152600,Frame,Farming
+Urban,Dodoma,East,9115500,Frame,Apartment
+Urban,Dar es Salaam,East,1600000,Masonry,Hospitality
+Urban,Dodoma,East,2575965,Frame,Farming
+Urban,Dodoma,East,220000,Metal Clad,Hospitality
+Urban,Dar es Salaam,East,1800000,Frame,Apartment
+Urban,Dodoma,East,16998000,Frame,Office Bldg
+Urban,Dodoma,East,14450000,Frame,Office Bldg
+Urban,Kigoma,East,2835800,Metal Clad,Manufacturing
+Urban,Dar es Salaam,Midwest,2280000,Frame,Hospitality
+Urban,Mwanza,East,3960000,Frame,Office Bldg
+Urban,Mwanza,Northeast,5272975,Frame,Apartment
+Urban,Dodoma,Northeast,6354220,Frame,Apartment
+Urban,Dar es Salaam,East,8892200,Masonry,Apartment
+Urban,Dodoma,East,4651680,Frame,Apartment
+Urban,Dodoma,East,5990067,Frame,Apartment
+Rural,Dodoma,East,4102500,Frame,Farming
+Urban,Dodoma,East,3400000,Frame,Construction
+Urban,Dodoma,East,9973900,Frame,Apartment
+Urban,Dodoma,East,15480000,Frame,Office Bldg
+Rural,Mwanza,East,2446600,Frame,Farming
+Urban,Kilimanjaro,Northeast,8861500,Frame,Office Bldg
+Urban,Dodoma,Northeast,97920,Frame,Office Bldg
+Urban,Kigoma,East,5150000,Frame,Apartment
+Rural,Dar es Salaam,Midwest,1451662,Masonry,Farming
+Urban,Dodoma,East,1761960,Masonry,Office Bldg
+Rural,Dodoma,East,1649105,Frame,Farming
+Urban,Dodoma,East,2329500,Frame,Apartment
+Urban,Dar es Salaam,East,721500,Frame,Apartment
+Urban,Dar es Salaam,East,2455000,Frame,Apartment
+Urban,Kigoma,East,3363463,Frame,Farming
+Rural,Kigoma,Midwest,1568100,Frame,Farming
+Urban,Mwanza,Midwest,2063960,Masonry,Organization
+Urban,Dodoma,Northeast,1806500,Frame,Apartment
+Urban,Dodoma,East,49837500,Fire Resist,Apartment
+Rural,Dar es Salaam,East,2244800,Frame,Farming
+Urban,Dar es Salaam,East,10346950,Frame,Office Bldg
+Urban,Dodoma,East,8150000,Frame,Apartment
+Urban,Mwanza,East,1697200,Frame,Other
+Urban,Kigoma,Northeast,3334353,Metal Clad,Farming
+Rural,Dodoma,Midwest,6020060,Masonry,Farming
+Urban,Dodoma,East,1381370,Frame,Organization
+Urban,Dar es Salaam,East,2442400,Frame,Retail
+Urban,Kigoma,East,4193603,Frame,Farming
+Rural,Dodoma,Midwest,3725520,Masonry,Farming
+Urban,Dodoma,East,7394300,Frame,Apartment
+Urban,Dar es Salaam,East,2402500,Frame,Apartment
+Urban,Dar es Salaam,East,1693000,Frame,Farming
+Urban,Dar es Salaam,East,9148076,Frame,Manufacturing
+Urban,Dar es Salaam,East,3950000,Frame,Apartment
+Urban,Kigoma,East,14183900,Frame,Apartment
+Urban,Kigoma,Midwest,35245000,Masonry,Apartment
+Urban,Arusha,Midwest,294700,Masonry,Office Bldg
+Urban,Dar es Salaam,Central,4488000,Frame,Apartment
+Urban,Kilimanjaro,East,1595500,Frame,Office Bldg
+Urban,Kigoma,Central,394220,Frame,Retail
+Urban,Dodoma,Midwest,723900,Fire Resist,Office Bldg
+Rural,Kigoma,East,2006700,Frame,Farming
+Urban,Dodoma,Midwest,979572,Frame,Retail
+Urban,Dodoma,East,5086300,Frame,Office Bldg
+Rural,Dodoma,East,4353100,Frame,Farming
+Urban,Iringa,East,2056700,Frame,Other
+Urban,Dodoma,Midwest,4886675,Masonry,Apartment
+Rural,Dodoma,East,1973200,Frame,Farming
+Urban,Dar es Salaam,East,4156000,Masonry,Hospitality
+Urban,Dodoma,East,1045000,Frame,Apartment
+Urban,Dar es Salaam,East,800000,Frame,Construction
+Urban,Dodoma,East,4483000,Frame,Office Bldg
+Rural,Kilimanjaro,East,3074775,Frame,Farming
+Urban,Dodoma,Midwest,1834200,Frame,Hospitality
+Urban,Dar es Salaam,East,13370000,Frame,Apartment
+Urban,Kigoma,East,14474600,Fire Resist,Apartment
+Rural,Kigoma,Midwest,2103390,Masonry,Farming
+Urban,Dodoma,Midwest,7750100,Masonry,Other
+Urban,Kigoma,East,9250000,Frame,Office Bldg
+Rural,Kigoma,Midwest,2867650,Frame,Farming
+Rural,Dodoma,Midwest,2798650,Masonry,Farming
+Urban,Dodoma,East,2468300,Frame,Apartment
+Urban,Dar es Salaam,East,270000,Masonry,Retail
+Urban,Kigoma,East,1374100,Masonry,Office Bldg
+Urban,Dodoma,Midwest,4077100,Masonry,Apartment
+Rural,Mwanza,East,1651300,Frame,Farming
+Urban,Kigoma,Northeast,2785000,Frame,Organization
+Urban,Dodoma,Midwest,3086048,Frame,Hospitality
+Urban,Dodoma,East,1974300,Masonry,Organization
+Rural,Dodoma,East,3660780,Frame,Farming
+Urban,Dodoma,East,2550000,Frame,Apartment
+Urban,Dodoma,East,2730000,Metal Clad,Hospitality
+Urban,Dodoma,East,963100,Metal Clad,Apartment
+Rural,Dodoma,East,1419500,Frame,Farming
+Urban,Arusha,East,2758482,Fire Resist,Apartment
+Urban,Dodoma,Central,661900,Frame,Apartment
+Urban,Dodoma,East,19451600,Frame,Office Bldg
+Urban,Mwanza,East,1292345,Frame,Office Bldg
+Urban,Dar es Salaam,Northeast,9702682,Frame,Apartment
+Urban,Kilimanjaro,East,10198700,Fire Resist,Office Bldg
+Urban,Mwanza,Central,714000,Frame,Apartment
+Rural,Dar es Salaam,Northeast,2099525,Frame,Farming
+Urban,Dodoma,East,16200000,Frame,Office Bldg
+Urban,Dodoma,East,2570600,Masonry,Office Bldg
+Urban,Dodoma,East,1280000,Fire Resist,Hospitality
+Urban,Arusha,East,205000,Fire Resist,Retail
+Urban,Dar es Salaam,Central,1760800,Frame,Apartment
+Urban,Dodoma,East,2812559,Frame,Farming
+Rural,Dodoma,East,3943000,Frame,Farming
+Urban,Dodoma,East,3107790,Masonry,Office Bldg
+Urban,Kilimanjaro,East,9448200,Frame,Apartment
+Rural,Dodoma,Central,10617800,Frame,Farming
+Urban,Dar es Salaam,East,847300,Frame,Apartment
+Urban,Dodoma,East,400000,Masonry,Office Bldg
+Urban,Iringa,East,363200,Frame,Office Bldg
+Urban,Kigoma,Midwest,2922600,Masonry,Apartment
+Urban,Dodoma,Midwest,500500,Masonry,Apartment
+Rural,Dodoma,East,1927450,Frame,Farming
+Rural,Kigoma,East,2660299,Frame,Farming
+Urban,Kigoma,Midwest,3980100,Masonry,Apartment
+Urban,Mwanza,Midwest,2987000,Masonry,Apartment
+Urban,Dodoma,Northeast,16429900,Frame,Apartment
+Urban,Dodoma,East,16950000,Frame,Apartment
+Urban,Dodoma,East,36909180,Metal Clad,Manufacturing
+Urban,Kigoma,East,9600000,Frame,Office Bldg
+Urban,Dodoma,East,22050000,Frame,Office Bldg
+Urban,Dodoma,East,3850000,Frame,Construction
+Urban,Iringa,Northeast,13514081,Frame,Recreation
+Urban,Kigoma,East,2000000,Frame,Hospitality
+Rural,Dodoma,Midwest,1658765,Masonry,Farming
+Urban,Dodoma,Central,8272853,Masonry,Apartment
+Urban,Dodoma,East,6750000,Frame,Apartment
+Urban,Dodoma,Midwest,7828000,Masonry,Office Bldg
+Urban,Dodoma,East,373500,Frame,Office Bldg
+Urban,Kigoma,East,17050000,Frame,Office Bldg
+Rural,Dar es Salaam,East,1958400,Frame,Farming
+Urban,Kigoma,East,17746832,Masonry,Apartment
+Urban,Dodoma,Midwest,6040300,Masonry,Apartment
+Rural,Kigoma,Midwest,2224219,Frame,Farming
+Urban,Dodoma,East,847300,Frame,Office Bldg
+Urban,Dodoma,Midwest,782428,Masonry,Apartment
+Urban,Dodoma,East,299400,Frame,Office Bldg
+Urban,Mwanza,Midwest,1397100,Masonry,Office Bldg
+Urban,Arusha,East,1714835,Frame,Apartment
+Urban,Dodoma,Central,1991600,Frame,Organization
+Urban,Dodoma,Midwest,3701573,Frame,Farming
+Urban,Dodoma,East,5460000,Frame,Apartment
+Rural,Dar es Salaam,East,3136600,Frame,Farming
+Urban,Kigoma,East,1780000,Frame,Hospitality
+Urban,Dar es Salaam,East,230000,Frame,Manufacturing
+Urban,Dodoma,East,1463800,Frame,Farming
+Rural,Mwanza,Northeast,3579800,Metal Clad,Farming
+Urban,Kigoma,East,1275600,Frame,Apartment
+Rural,Dar es Salaam,East,5781710,Frame,Farming
+Urban,Iringa,Northeast,320000,Masonry,Retail
+Urban,Kigoma,East,1379400,Frame,Apartment
+Rural,Arusha,Midwest,6385452,Frame,Farming
+Urban,Dodoma,Midwest,4671000,Masonry,Apartment
+Rural,Kigoma,East,199000,Frame,Retail
+Urban,Dodoma,Midwest,2100000,Frame,Apartment
+Urban,Dodoma,East,1875000,Masonry,Hospitality
+Rural,Dodoma,Midwest,2201500,Frame,Farming
+Urban,Dodoma,East,1986100,Frame,Apartment
+Urban,Dodoma,Midwest,105000,Masonry,Other
+Urban,Dodoma,East,3700000,Masonry,Office Bldg
+Urban,Dodoma,Midwest,29128000,Fire Resist,Apartment
+Urban,Dar es Salaam,Northeast,10700000,Frame,Hospitality
+Rural,Kigoma,Midwest,1778600,Frame,Farming
+Rural,Dodoma,East,3866420,Frame,Farming
+Urban,Kigoma,East,1037500,Frame,Manufacturing
+Rural,Dar es Salaam,East,2480800,Frame,Farming
+Urban,Iringa,Midwest,578400,Masonry,Office Bldg
+Urban,Kigoma,East,3178400,Frame,Office Bldg
+Urban,Dodoma,Northeast,7150000,Masonry,Apartment
+Urban,Dar es Salaam,East,1604800,Frame,Hospitality
+Urban,Dar es Salaam,East,18275350,Frame,Office Bldg
+Urban,Arusha,East,710400,Masonry,Office Bldg
+Urban,Arusha,Midwest,2205950,Masonry,Apartment
+Urban,Dar es Salaam,Midwest,8166050,Fire Resist,Apartment
+Urban,Kigoma,Midwest,3222081,Masonry,Farming
+Urban,Dodoma,East,371600,Frame,Hospitality
+Urban,Dar es Salaam,Midwest,1365000,Masonry,Hospitality
+Urban,Dodoma,East,24000000,Frame,Apartment
+Urban,Dodoma,East,7700000,Fire Resist,Construction
+Urban,Dodoma,Midwest,4578800,Frame,Farming
+Rural,Dodoma,Northeast,2477200,Frame,Farming
+Urban,Dodoma,East,3432600,Frame,Office Bldg
+Rural,Dar es Salaam,Midwest,172100,Frame,Farming
+Urban,Dodoma,East,11147050,Fire Resist,Apartment
+Urban,Dodoma,East,2007000,Frame,Office Bldg
+Urban,Dodoma,East,9404500,Frame,Apartment
+Urban,Dodoma,East,5056900,Fire Resist,Apartment
+Urban,Kigoma,Midwest,4577032,Frame,Farming
+Urban,Dar es Salaam,East,953100,Metal Clad,Office Bldg
+Rural,Mwanza,East,2562500,Fire Resist,Manufacturing
+Urban,Kigoma,East,6908000,Frame,Office Bldg
+Urban,Dodoma,Northeast,1588100,Masonry,Recreation
+Urban,Dar es Salaam,East,311200,Frame,Apartment
+Urban,Dodoma,East,14850000,Frame,Office Bldg
+Urban,Dodoma,East,1557500,Frame,Office Bldg
+Urban,Dodoma,East,4267000,Frame,Office Bldg
+Urban,Dodoma,Midwest,1702350,Frame,Apartment
+Urban,Kilimanjaro,East,280600,Frame,Office Bldg
+Urban,Kigoma,Midwest,2025100,Masonry,Office Bldg
+Urban,Dodoma,East,6748000,Frame,Apartment
+Urban,Dodoma,Midwest,2067500,Fire Resist,Service
+Urban,Dodoma,East,3235700,Frame,Apartment
+Urban,Dodoma,East,2356100,Frame,Hospitality
+Urban,Dar es Salaam,East,7932500,Frame,Apartment
+Urban,Dodoma,East,1851125,Frame,Office Bldg
+Urban,Dodoma,East,8345500,Frame,Apartment
+Urban,Arusha,East,2400000,Frame,Construction
+Urban,Dodoma,Midwest,1675000,Frame,Hospitality
+Urban,Dodoma,Northeast,145680,Frame,Office Bldg
+Urban,Dar es Salaam,East,13900000,Frame,Office Bldg
+Urban,Dar es Salaam,East,13575000,Frame,Office Bldg
+Urban,Kigoma,East,5950500,Metal Clad,Office Bldg
+Urban,Dar es Salaam,Central,1569440,Masonry,Organization
+Urban,Dodoma,East,2131900,Masonry,Retail
+Urban,Kigoma,Midwest,631410,Frame,Farming
+Urban,Dar es Salaam,East,1856637,Masonry,Hospitality
+Urban,Dodoma,Midwest,2321900,Frame,Manufacturing
+Urban,Dar es Salaam,East,4726686,Frame,Farming
+Urban,Dodoma,Northeast,1444255,Frame,Organization
+Urban,Dodoma,East,1830900,Frame,Office Bldg
+Urban,Dar es Salaam,Northeast,1325200,Frame,Organization
+Urban,Dodoma,East,1267625,Frame,Office Bldg
+Rural,Dodoma,East,3409000,Metal Clad,Farming
+Urban,Kigoma,East,33250000,Frame,Apartment
+Urban,Dar es Salaam,East,320100,Frame,Apartment
+Urban,Mwanza,Midwest,275000,Masonry,Apartment
+Urban,Mwanza,Midwest,1519100,Masonry,Apartment
+Rural,Dodoma,Midwest,2182250,Frame,Farming
+Rural,Dar es Salaam,Midwest,4328620,Frame,Farming
+Urban,Dodoma,East,1840000,Masonry,Apartment
+Urban,Dodoma,East,21250000,Frame,Office Bldg
+Rural,Dodoma,East,2534633,Frame,Farming
+Urban,Dodoma,East,2494300,Frame,Apartment
+Urban,Dodoma,East,2562500,Frame,Apartment
+Urban,Dodoma,Midwest,685000,Masonry,Hospitality
+Urban,Mwanza,East,503000,Masonry,Hospitality
+Urban,Kilimanjaro,East,10259600,Frame,Apartment
+Urban,Dodoma,East,3798400,Metal Clad,Office Bldg
+Urban,Kigoma,East,2269865,Masonry,Retail
+Urban,Dar es Salaam,East,2363700,Frame,Farming
+Urban,Dodoma,Midwest,1960200,Masonry,Farming
+Urban,Dodoma,Midwest,16833800,Fire Resist,Apartment
+Rural,Dodoma,East,4127900,Metal Clad,Farming
+Urban,Dar es Salaam,East,2753500,Masonry,Office Bldg
+Urban,Dar es Salaam,East,10518041,Frame,Office Bldg
+Urban,Kigoma,East,1554500,Frame,Farming
+Urban,Kigoma,East,1115870,Frame,Farming
+Urban,Mwanza,East,15625000,Frame,Office Bldg
+Urban,Dodoma,Midwest,787500,Frame,Apartment
+Urban,Dodoma,East,15750000,Masonry,Apartment
+Urban,Dar es Salaam,Central,320000,Masonry,Retail
+Rural,Dar es Salaam,Midwest,2611400,Frame,Farming
+Rural,Dodoma,East,2398000,Metal Clad,Farming
+Urban,Mwanza,East,2329942,Frame,Farming
+Urban,Kigoma,Midwest,1305100,Frame,Apartment
+Rural,Dodoma,East,4981500,Frame,Farming
+Urban,Dodoma,East,535000,Fire Resist,Retail
+Urban,Dar es Salaam,East,10397500,Frame,Apartment
+Urban,Kigoma,East,2003000,Masonry,Apartment
+Urban,Dodoma,East,10808800,Frame,Office Bldg
+Urban,Dodoma,East,1962400,Frame,Apartment
+Urban,Dar es Salaam,East,2423500,Frame,Apartment
+Rural,Dar es Salaam,East,3067800,Frame,Farming
+Urban,Dar es Salaam,Central,1202090,Frame,Organization
+Urban,Dar es Salaam,East,3062000,Frame,Apartment
+Urban,Kigoma,East,2815900,Metal Clad,Manufacturing
+Urban,Kigoma,Northeast,790000,Masonry,Apartment
+Urban,Arusha,East,1975000,Fire Resist,Hospitality
+Urban,Dar es Salaam,Midwest,2070000,Masonry,Apartment
+Urban,Kilimanjaro,East,847300,Frame,Apartment
+Urban,Kigoma,East,2029750,Frame,Apartment
+Rural,Dodoma,East,2636313,Frame,Farming
+Urban,Kigoma,East,2080000,Masonry,Hospitality
+Urban,Dodoma,East,205000,Fire Resist,Retail
+Urban,Dodoma,East,1936200,Frame,Farming
+Urban,Dodoma,Midwest,1403100,Frame,Medical
+Urban,Iringa,Central,315000,Frame,Apartment
+Urban,Dodoma,East,2000000,Masonry,Apartment
+Urban,Dodoma,East,9900000,Frame,Apartment
+Urban,Dar es Salaam,Central,3255300,Frame,Hospitality
+Rural,Dodoma,East,4477175,Frame,Farming
+Urban,Dar es Salaam,East,2395000,Frame,Hospitality
+Urban,Dodoma,East,5550000,Fire Resist,Apartment
+Urban,Kilimanjaro,East,1922800,Metal Clad,Office Bldg
+Urban,Dodoma,East,3028850,Frame,Farming
+Rural,Dar es Salaam,East,10811785,Metal Clad,Retail
+Urban,Kigoma,East,30000,Fire Resist,Service
+Urban,Kigoma,East,15700000,Frame,Office Bldg
+Urban,Dodoma,Midwest,5503255,Masonry,Office Bldg
+Urban,Kigoma,Midwest,5015000,Masonry,Manufacturing
+Urban,Kigoma,Central,601000,Frame,Other
+Urban,Dodoma,East,1563500,Frame,Retail
+Rural,Dodoma,East,10979275,Frame,Farming
+Urban,Dar es Salaam,East,6198000,Frame,Office Bldg
+Urban,Kigoma,Midwest,504000,Frame,Apartment
+Urban,Dodoma,Midwest,2211300,Masonry,Service
+Rural,Mwanza,Northeast,6000902,Frame,Farming
+Urban,Kigoma,East,660473,Frame,Apartment
+Urban,Dodoma,East,4978985,Frame,Farming
+Urban,Dodoma,East,5213100,Frame,Apartment
+Rural,Dodoma,East,2336132,Metal Clad,Farming
+Urban,Dodoma,East,6253000,Frame,Apartment
+Urban,Dodoma,East,1500000,Fire Resist,Hospitality
+Rural,Dodoma,Midwest,2984500,Metal Clad,Farming
+Urban,Dodoma,Midwest,2502600,Masonry,Apartment
+Urban,Arusha,East,8115500,Fire Resist,Apartment
+Rural,Dodoma,East,2162291,Frame,Farming
+Rural,Dodoma,Midwest,4064995,Masonry,Farming
+Rural,Mwanza,East,3295800,Frame,Farming
+Urban,Dar es Salaam,East,9710700,Frame,Apartment
+Urban,Kilimanjaro,East,2350000,Masonry,Apartment
+Urban,Mwanza,East,1807440,Frame,Organization
+Urban,Dar es Salaam,Midwest,3175400,Masonry,Office Bldg
+Urban,Dodoma,Midwest,3741300,Fire Resist,Apartment
+Rural,Dodoma,East,2806200,Frame,Farming
+Urban,Dodoma,Northeast,6169400,Frame,Apartment
+Urban,Arusha,East,2325718,Metal Clad,Manufacturing
+Urban,Dar es Salaam,East,245000,Frame,Service
+Urban,Dodoma,Midwest,4201800,Frame,Farming
+Rural,Dodoma,Midwest,2820265,Frame,Farming
+Urban,Dodoma,East,12220000,Frame,Office Bldg
+Urban,Kilimanjaro,East,1144300,Frame,Apartment
+Urban,Dodoma,East,4530000,Frame,Apartment
+Urban,Dar es Salaam,Northeast,552300,Frame,Apartment
+Urban,Dodoma,East,2000300,Masonry,Office Bldg
+Urban,Iringa,East,3990000,Frame,Apartment
+Urban,Kigoma,East,5850000,Frame,Apartment
+Urban,Dodoma,East,6250000,Frame,Apartment
+Urban,Dodoma,Northeast,1327600,Frame,Apartment
+Urban,Kigoma,East,1510000,Masonry,Hospitality
+Urban,Kigoma,East,3871000,Frame,Apartment
+Urban,Mwanza,East,513300,Frame,Apartment
+Rural,Dodoma,East,2943800,Frame,Farming
+Urban,Dodoma,Midwest,3952500,Masonry,Manufacturing
+Urban,Dodoma,East,8923000,Frame,Apartment
+Urban,Dodoma,Midwest,2900000,Fire Resist,Apartment
+Urban,Dodoma,East,6450000,Frame,Office Bldg
+Urban,Mwanza,East,4479400,Frame,Apartment
+Urban,Dodoma,Midwest,2030600,Frame,Farming
+Rural,Kigoma,East,2013357,Frame,Farming
+Rural,Arusha,East,4017155,Frame,Farming
+Urban,Dodoma,East,11650000,Frame,Office Bldg
+Urban,Iringa,East,9250000,Frame,Apartment
+Rural,Dar es Salaam,Northeast,2198800,Frame,Farming
+Rural,Dodoma,East,3553009,Frame,Farming
+Urban,Dodoma,Midwest,1063100,Masonry,Apartment
+Urban,Dodoma,East,2854500,Masonry,Apartment
+Urban,Kigoma,East,3356200,Masonry,Construction
+Rural,Kigoma,East,1882600,Frame,Farming
+Rural,Dodoma,East,2393232,Frame,Farming
+Urban,Kigoma,East,14678200,Frame,Office Bldg
+Rural,Dar es Salaam,East,5017360,Frame,Farming
+Urban,Kigoma,East,2625000,Frame,Apartment
+Urban,Dodoma,East,285700,Frame,Office Bldg
+Urban,Kilimanjaro,East,275000,Fire Resist,Retail
+Urban,Kigoma,East,10396250,Frame,Office Bldg
+Urban,Dar es Salaam,East,27208210,Fire Resist,Apartment
+Urban,Dodoma,Midwest,1740000,Masonry,Office Bldg
+Rural,Dodoma,Midwest,2464755,Metal Clad,Farming
+Urban,Dodoma,East,535000,Frame,Office Bldg
+Urban,Dar es Salaam,East,2837500,Frame,Manufacturing
+Urban,Mwanza,Midwest,1400000,Masonry,Organization
+Urban,Dodoma,Midwest,1711268,Frame,Manufacturing
+Urban,Dodoma,East,1780000,Masonry,Hospitality
+Urban,Kilimanjaro,East,10746600,Frame,Apartment
+Urban,Dodoma,East,645000,Fire Resist,Retail
+Rural,Kigoma,East,3724339,Frame,Farming
+Urban,Kigoma,East,12493000,Frame,Apartment
+Urban,Dodoma,Midwest,539040,Frame,Retail
+Urban,Kigoma,East,2159000,Frame,Retail
+Urban,Dodoma,East,3750000,Frame,Apartment
+Rural,Kigoma,East,100000,Metal Clad,Farming
+Rural,Dodoma,East,1121600,Metal Clad,Farming
+Urban,Kigoma,East,9000000,Fire Resist,Apartment
+Urban,Dar es Salaam,East,292200,Frame,Apartment
+Urban,Iringa,Northeast,345000,Metal Clad,Retail
+Urban,Mwanza,East,11575700,Frame,Apartment
+Urban,Kigoma,Central,608500,Frame,Apartment
+Urban,Dodoma,East,5114500,Frame,Office Bldg
+Urban,Dodoma,Midwest,4822450,Masonry,Office Bldg
+Urban,Dodoma,East,1125600,Masonry,Apartment
+Urban,Kigoma,East,9377600,Frame,Apartment
+Rural,Dodoma,East,3920500,Frame,Farming
+Urban,Kilimanjaro,Northeast,626000,Masonry,Office Bldg
+Rural,Dar es Salaam,Midwest,4132600,Frame,Farming
+Rural,Dodoma,East,6235057,Frame,Farming
+Rural,Dodoma,Northeast,1960000,Frame,Farming
+Rural,Kigoma,East,2500000,Metal Clad,Farming
+Urban,Kigoma,Midwest,3883300,Metal Clad,Farming
+Urban,Kigoma,East,1425000,Masonry,Apartment
+Urban,Dar es Salaam,East,1545100,Frame,Office Bldg
+Urban,Kigoma,Midwest,1665100,Frame,Apartment
+Urban,Dodoma,East,8245000,Frame,Apartment
+Urban,Dodoma,East,2432600,Frame,Retail
+Urban,Iringa,East,1480000,Fire Resist,Hospitality
+Urban,Mwanza,East,9050000,Frame,Apartment
+Rural,Dar es Salaam,East,1480755,Frame,Farming
+Urban,Iringa,Northeast,4101750,Fire Resist,Office Bldg
+Urban,Dodoma,Central,1739100,Frame,Apartment
+Urban,Dodoma,East,2250000,Frame,Office Bldg
+Urban,Dodoma,East,1000000,Frame,Retail
+Urban,Dodoma,East,200000,Frame,Retail
+Urban,Dodoma,East,200000,Frame,Retail
+Urban,Dodoma,East,250000,Frame,Retail
+Urban,Dodoma,East,1000000,Frame,Retail
