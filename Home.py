@@ -84,15 +84,15 @@ fig_investment.update_layout(
 
 try:
  with st.expander("Tabular"):
-  #st.dataframe(df_selection,use_container_width=True)
+  st.dataframe(df_selection,width=True)
   shwdata = st.multiselect('Filter :', df_selection.columns, default=["Location","State","Region","Investment","Construction","BusinessType"])
-  st.dataframe(df_selection[shwdata],use_container_width=True
+  st.dataframe(df_selection[shwdata],width=True
   )
  
- df_selection['State'].replace(['Dodoma','Kigoma','Iringa','Mwanza','Dar es Salaam','Kilimanjaro','Arusha'],[1,2,3,4,5,6,7],inplace=True)
- df_selection['Location'].replace(['Urban','Rural'],[1,2],inplace=True)
- df_selection['Region'].replace(['East','Midwest','Northeast','Central'],[1,2,3,4],inplace=True)
- df_selection['Construction'].replace(['Frame','Fire Resist','Masonry','Metal Clad'],[1,2,3,4],inplace=True)
+ df_selection['State'].replace(['Dodoma','Kigoma','Iringa','Mwanza','Dar es Salaam','Kilimanjaro','Arusha'],[1,2,3,4,5,6,7])
+ df_selection['Location'].replace(['Urban','Rural'],[1,2])
+ df_selection['Region'].replace(['East','Midwest','Northeast','Central'],[1,2,3,4])
+ df_selection['Construction'].replace(['Frame','Fire Resist','Masonry','Metal Clad'],[1,2,3,4])
 
  X=df_selection.drop(columns=['BusinessType'])
  y=df_selection.drop(columns=['Location',  'State',  'Region',  'Investment',  'Construction'])
@@ -108,7 +108,7 @@ try:
  col1,col2=st.columns(2)
 
  with col1:
-  st.dataframe(df_selection["BusinessType"].unique(),use_container_width=True)
+  st.dataframe(df_selection["BusinessType"].unique(),width=True)
 
  with col2:
   st.write("Loan Probability:", round(accuracy,2))
@@ -117,7 +117,7 @@ try:
   new_user=clf.predict([[df_selection["State"].unique(),df_selection["Location"].unique(),df_selection["Region"].unique(),0,df_selection["Construction"].unique()]]) 
   st.write("Recommended Facility")
   st.info(",".join(new_user))
- st.plotly_chart(fig_investment,use_container_width=False,theme="streamlit") 
+ st.plotly_chart(fig_investment,width=False,theme="streamlit") 
 
 except:
      st.info("One of selection is Required")
